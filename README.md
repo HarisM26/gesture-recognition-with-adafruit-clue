@@ -10,4 +10,4 @@ Machine learning gesture classifier running on resource-constrained microcontrol
 - 54% reduction in classification time through algorithm optimisation
 
 ## My Role
-Solo project (dissertation) — implemented ML algorithm, built MVC interface, resolved memory optimisation challenges.
+Solo project (dissertation) — implemented ML algorithm, fast interface, resolved memory optimisation challenges.
